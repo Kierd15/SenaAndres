@@ -1,0 +1,72 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+body{
+    background-color: rgb(2, 14, 48);
+}
+
+#contenedor{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    grid-template-rows: 1fr 1fr 1fr;
+    gap: 10px;
+    width: 90%;
+    background-color: bisque;
+    margin-left: auto;
+    margin-right: auto;
+
+    grid-template-areas:
+    "espacio espacio espacio"
+    "espacio espacio espacio"
+    "espacio espacio espacio"
+    "num10 num10 num10";
+
+}
+
+
+
+
+.espacio{
+    height: 300px;
+    border: 2px solid green;
+    padding: 10px;
+}
+
+header{
+    color: antiquewhite;
+    display: flex;
+    justify-content: center;
+    height: 80px;
+    align-items: center;
+}
+
+.num10{
+    height: 300px;
+    border: 2px solid green;
+    grid-area: num10;
+}
+
+input[type="number"],
+input[type="text"] {
+    margin: 5px;
+    padding: 8px;
+    width: 70%;
+}
+
+input[type="radio"] {
+    width: auto;
+}
+
+button {
+    padding: 8px 15px;
+    background: #007BFF;
+    color: white;
+    border: none;
+    border-radius: 10px;
+}
+
+button:hover {
+    background: #0056b3;
+}

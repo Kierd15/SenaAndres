@@ -1,0 +1,38 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+
+body{
+    background-color: #FA461E;
+}
+
+
+header{
+    background-color: #910000;
+    height: 45px;
+    width: 100%;
+}
+
+
+.cheader{
+    background-color: azure;
+}
+
+
+#hmao{
+    background-color: #DE881F;
+}
+
+main{
+    background-color: #A6262C;
+    height: 15em;
+    width: 350px;
+}
+
+.container{
+    width: 80%;
+    margin-left: auto;
+    margin-right: auto;
+}

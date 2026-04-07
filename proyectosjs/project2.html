@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+</body>
+<script>
+    console.log()
+console.log('Bienvenido al programa para ver promedio de edades')
+console.log()
+
+sumaEdad = 0
+edad = 0
+
+for (let i = 0; i < 10; i++) {
+    edad = parseInt(prompt('Ingrese la edad de la persona: ' + (i + 1)))
+    console.log()
+    sumaEdad += edad
+}
+
+promedio = sumaEdad / 10
+
+console.log('El promedio de edades es: ' + promedio)
+</script>
+</html>

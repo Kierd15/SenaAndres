@@ -1,0 +1,108 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+#cont{
+    display: grid;
+    grid-template-columns: 1fr 3fr 1fr;
+    grid-template-rows: 100px 1fr 100px;
+    gap: 10px;
+    height: 100vh;
+
+    grid-template-areas:
+    "header header header"
+    "aside main main"
+    ". footer .";
+}
+
+header{
+    grid-area: header;
+    background-color: #2F5D8C ;
+}
+
+aside{
+    grid-area: aside;
+    background-color: #4F8A8B;
+}
+
+main{
+    grid-area: main;
+    background-color: #ece8dc;
+    padding: 20px;
+}
+
+footer{
+    grid-area: footer;
+    background-color: #3A4A5A;
+    color: white;
+}
+
+.title{
+    background-color: #D6C6A8;
+    border-radius: 8px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding-left: 20px;
+    padding-right: 20px;
+    width: fit-content;
+    margin: 0 auto;
+    height: 70px;
+    border: solid 1px #2F5D8C;
+    margin-bottom: 20px;
+}
+
+.cards{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+
+}
+
+.card{
+    background-color: #3A4A5A;
+    border-radius: 10px;
+    padding: 20px;
+    text-align: center;
+    border: solid 1px #2F5D8C;
+}
+
+.cardcolor{
+    background-color: #346869;
+    border-radius: 10px;
+    padding: 20px;
+    text-align: center;
+    border: dotted 1px black;
+}
+
+
+.cards2{
+    margin-top: 20px;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: 100px 150px 50px 200px;
+    gap: 20px;
+}
+
+.card1{
+    grid-column-start: 1;
+    grid-column-end: 3;
+
+}
+
+.card4{
+    grid-column-start: 2;
+    grid-column-end: 4;
+}
+
+.card5{
+    grid-column-start: 1;
+    grid-column-end: 4;
+}
+
+.card6{
+    grid-column-start: 2;
+    grid-column-end: 4;
+}
+
